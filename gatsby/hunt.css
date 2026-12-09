@@ -1,0 +1,137 @@
+/* all */
+
+body {
+    background-size: 100% 100%;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+
+    color: transparent; /* make text invisible */
+}
+
+img {
+	margin: auto;
+}
+
+/* shore */
+
+#seashore {
+position: absolute;
+}
+
+#sign1 {
+position: absolute; bottom: 7%; left: 35%; 
+}
+
+#bush1a {
+position: absolute; bottom: 5%; left: 25%; 
+}
+
+#bush1b {
+position: absolute; bottom: 5%; right: 15%; 
+}
+
+/* bird */
+
+#parrot {
+position: absolute; width: 20%; height: 60%;
+}
+
+#tree2 {
+position: absolute; bottom: 5%;
+}
+
+#bush2 {
+position: absolute; bottom: 5%; width: 30%; height: 40%; left: 15%;
+}
+
+#sign2 {
+position: absolute; right: 25%; bottom: 7%; width: 30%; height: 35%;
+}
+
+/* seashells */
+
+#sign3 {
+width: 30%; height: 30%;
+vertical-align: bottom;
+}
+
+#sea-shells-by-the-sea-shore {
+position: absolute; top: 5%; left: 5%; width: 90%; text-align: center;
+}
+
+#shell-line-1, #shell-line-2 {
+padding: 1em;
+justify-content: center;
+}
+
+#shell-line-1 {
+background-image: linear-gradient(180deg, #1d5c22, #f3f207);
+border-radius: 1em 1em 0 0;
+}
+
+#shell-line-2 {
+background-image: linear-gradient(180deg, #f3f207, #00bcd4);
+border-radius: 0 0 1em 1em;
+}
+
+.shell {
+width: 12vw; height: 25vh;
+}
+
+/* xmarks */
+
+.unlocked {
+transition: all .5s ease-in;
+}
+
+.unlocked:hover {
+transform: translate(0, -30%);
+}
+
+#monkey {
+position: absolute; bottom: 35%; width: 20%; height: 30%; right: 15%; 
+background-image: url(images/monkey.png); background-size: 100% 100%;
+}
+
+#key {
+position: absolute; bottom: 0%; left: 10%; width: 25%; height: 25%;
+}
+
+#tree3 {
+position: absolute; bottom: 5%; width: 40%; height: 80%; right: 5%;
+}
+
+#chest {
+position: absolute; bottom: 5%; width: 30%; height: 40%; left: 15%;
+}
+
+#lock {
+position: absolute; bottom: 15%; width: 20%; height: 30%; left: 21%;
+}
+
+#lock::before {
+content: ''; position: absolute; bottom: 0; left: 21%; width: 20%; height: 25%;
+background-image: url(images/lock-back.png); background-size: 100% 100%;
+}
+
+#lock::after {
+content: ''; position: absolute; bottom: 0; left: 21%; width: 20%; height: 25%;
+background-image: url(images/lock-front.png); background-size: 100% 100%;
+}
+
+.lock {
+position: absolute; bottom: 0; left: 21%; width: 20%; height: 25%;
+}
+
+#lid {
+position: absolute; bottom: -35%; width: 30%; height: 80%; left: 15%;
+}
+
+#monkey.nice #key {
+  animation-duration: 1s;
+  animation-name: dropkey;
+  animation-fill-mode: forwards;
+  animation-timing-function: ease-in;
+  animation-delay: 0.5s;
+}
